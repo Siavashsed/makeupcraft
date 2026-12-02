@@ -610,5 +610,41 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Green Corrects Less Than You Think, and Peach Corrects More",
+    "slug": "color-correcting-peach-green-lavender",
+    "meta_description": "Color correcting explained: peach fixes more than green, lavender has one narrow job, and thin layers beat thick stripes. Here's what works and why.",
+    "date": "December 02, 2026",
+    "date_iso": "2026-12-02",
+    "author": "Sofia Marino",
+    "image": "https://images.pexels.com/photos/9742332/pexels-photo-9742332.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "britannica.com",
+      "aad.org"
+    ],
+    "posted_iso": "2026-12-02",
+    "available_languages": [
+      "en"
+    ]
+  },
+  {
+    "title": "Coty Paid $600 Million for Kylie Cosmetics, and Artists Should Pay Attention",
+    "slug": "coty-kylie-cosmetics-deal-2019",
+    "meta_description": "Coty's $600M deal for 51% of Kylie Cosmetics in 2019 shows what a pro makeup artist should learn about formulas, audiences and who owns the shelf.",
+    "date": "December 28, 2019",
+    "date_iso": "2019-12-28",
+    "author": "Selma Khoury",
+    "image": "https://images.pexels.com/photos/4910156/pexels-photo-4910156.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "reuters.com",
+      "coty.com",
+      "forbes.com"
+    ],
+    "posted_iso": "2026-12-02",
+    "historical": true,
+    "available_languages": [
+      "en"
+    ]
   }
 ]
