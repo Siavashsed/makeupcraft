@@ -646,5 +646,22 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Your Foundation Looks Patchy Because of Step Three, Not the Product",
+    "slug": "right-order-to-apply-makeup",
+    "meta_description": "The right order to apply makeup products decides whether your base melts or sits clean. A working MUA explains the sequence and why it changes the finish.",
+    "date": "December 03, 2026",
+    "date_iso": "2026-12-03",
+    "author": "Sofia Marino",
+    "image": "https://images.pexels.com/photos/6049358/pexels-photo-6049358.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "fda.gov",
+      "aad.org"
+    ],
+    "posted_iso": "2026-12-03",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
