@@ -698,5 +698,22 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Soft Contouring Works When You Stop Drawing Lines",
+    "slug": "soft-contouring-without-harsh-lines",
+    "meta_description": "Soft contouring for beginners: where to place shadow, which shade to buy and how to blend until no line is left. A working MUA's method.",
+    "date": "December 08, 2026",
+    "date_iso": "2026-12-08",
+    "author": "Sofia Marino",
+    "image": "https://images.pexels.com/photos/7675429/pexels-photo-7675429.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "journals.plos.org",
+      "fda.gov"
+    ],
+    "posted_iso": "2026-12-08",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
