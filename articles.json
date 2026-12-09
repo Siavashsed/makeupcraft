@@ -715,5 +715,39 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Hooded Eyes Need Makeup Placed for Open Lids, Not Closed Ones",
+    "slug": "makeup-for-hooded-eyes-pro-techniques",
+    "meta_description": "Makeup for hooded eyes works when you place shadow and liner on the open eye. Pro techniques for crease, liner and texture, tested on real clients.",
+    "date": "December 09, 2026",
+    "date_iso": "2026-12-09",
+    "author": "Sofia Marino",
+    "image": "https://images.pexels.com/photos/16017832/pexels-photo-16017832.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "aao.org",
+      "ncbi.nlm.nih.gov"
+    ],
+    "posted_iso": "2026-12-09",
+    "available_languages": [
+      "en"
+    ]
+  },
+  {
+    "title": "MoCRA's July 2024 Deadline Hit Makeup Artists Harder Than Brands Admitted",
+    "slug": "mocra-2024-deadline-makeup-artists",
+    "meta_description": "The FDA's July 1, 2024 MoCRA deadline changed what makeup artists should ask suppliers about every product in a kit. Here's what happened and why it matters.",
+    "date": "January 12, 2024",
+    "date_iso": "2024-01-12",
+    "author": "Sofia Marino",
+    "image": "https://images.pexels.com/photos/4620872/pexels-photo-4620872.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "fda.gov"
+    ],
+    "posted_iso": "2026-12-09",
+    "historical": true,
+    "available_languages": [
+      "en"
+    ]
   }
 ]
