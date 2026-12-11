@@ -766,5 +766,22 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Your Lash Type Decides the Mascara, Not the Hype",
+    "slug": "right-mascara-for-your-lash-type",
+    "meta_description": "Pick mascara by lash shape and weight, not by the tube's promise. A working MUA explains wands, formulas, curling timing and shelf life.",
+    "date": "December 11, 2026",
+    "date_iso": "2026-12-11",
+    "author": "Sofia Marino",
+    "image": "https://images.pexels.com/photos/5062633/pexels-photo-5062633.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "fda.gov",
+      "ncbi.nlm.nih.gov"
+    ],
+    "posted_iso": "2026-12-11",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
