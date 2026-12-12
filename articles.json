@@ -783,5 +783,22 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Your Wrist Veins Are Lying About Your Undertone",
+    "slug": "wrist-veins-lie-about-undertone",
+    "meta_description": "Foundation matching works when you test on the jaw in daylight, not when you read wrist veins. A working MUA explains undertone, depth and oxidation.",
+    "date": "December 12, 2026",
+    "date_iso": "2026-12-12",
+    "author": "Selma Khoury",
+    "image": "https://images.pexels.com/photos/4273368/pexels-photo-4273368.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "ncbi.nlm.nih.gov",
+      "skintone.google"
+    ],
+    "posted_iso": "2026-12-12",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
