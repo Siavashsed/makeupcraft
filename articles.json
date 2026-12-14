@@ -800,5 +800,23 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Stop Matching Eye Makeup to Shape Names. Match It to Lid Space",
+    "slug": "eye-makeup-for-eye-shapes-lid-space",
+    "meta_description": "Eye makeup for different eye shapes, explained by a working MUA: why lid space beats shape names, with fixes for hooded, monolid, deep-set and downturned eyes.",
+    "date": "December 14, 2026",
+    "date_iso": "2026-12-14",
+    "author": "Sofia Marino",
+    "image": "https://images.pexels.com/photos/19654320/pexels-photo-19654320.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "aao.org",
+      "fda.gov",
+      "echa.europa.eu"
+    ],
+    "posted_iso": "2026-12-14",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
