@@ -835,5 +835,41 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Your Face Shape Won't Tell You Where Blush Goes",
+    "slug": "blush-placement-face-shape-wrong",
+    "meta_description": "Blush placement by face shape charts fail because they ignore cheek anatomy. Here's the anchor-point method I teach other makeup artists instead.",
+    "date": "December 17, 2026",
+    "date_iso": "2026-12-17",
+    "author": "Sofia Marino",
+    "image": "https://images.pexels.com/photos/13933438/pexels-photo-13933438.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "journals.lww.com",
+      "doi.org"
+    ],
+    "posted_iso": "2026-12-17",
+    "available_languages": [
+      "en"
+    ]
+  },
+  {
+    "title": "Talc Panic of 2019 Showed Makeup Artists Their Kit Is Unregulated",
+    "slug": "talc-recall-2019-makeup-kit",
+    "meta_description": "The 2019 Johnson's baby powder recall exposed how little testing sits behind the talc in your kit. Here's what artists should have changed.",
+    "date": "August 23, 2019",
+    "date_iso": "2019-08-23",
+    "author": "Sofia Marino",
+    "image": "https://images.pexels.com/photos/5149734/pexels-photo-5149734.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "fda.gov",
+      "ewg.org",
+      "congress.gov"
+    ],
+    "posted_iso": "2026-12-17",
+    "historical": true,
+    "available_languages": [
+      "en"
+    ]
   }
 ]
