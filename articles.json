@@ -871,5 +871,23 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Five Drugstore Swaps That Beat My $40 Luxury Staples",
+    "slug": "drugstore-swaps-beat-luxury-makeup",
+    "meta_description": "Which drugstore products outperform luxury? A working makeup artist names the swaps she trusts, where splurging still pays, and how to test them.",
+    "date": "December 21, 2026",
+    "date_iso": "2026-12-21",
+    "author": "Sofia Marino",
+    "image": "https://images.pexels.com/photos/13656151/pexels-photo-13656151.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "fda.gov",
+      "loreal.com",
+      "aad.org"
+    ],
+    "posted_iso": "2026-12-21",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
