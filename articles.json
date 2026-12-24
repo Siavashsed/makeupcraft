@@ -906,5 +906,42 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Your Makeup Isn't Flat. Your Phone Is 12 Inches Away.",
+    "slug": "photograph-makeup-for-social-media",
+    "meta_description": "Photograph makeup for social media with soft window light, a 5-foot distance, 2x zoom and locked exposure. A working MUA's method.",
+    "date": "December 24, 2026",
+    "date_iso": "2026-12-24",
+    "author": "Bibiana Russo",
+    "image": "https://images.pexels.com/photos/4993020/pexels-photo-4993020.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "doi.org",
+      "energy.gov"
+    ],
+    "posted_iso": "2026-12-24",
+    "available_languages": [
+      "en"
+    ]
+  },
+  {
+    "title": "Asbestos Warnings Hit Talc, and Your Powder Kit Is Exposed",
+    "slug": "2019-talc-asbestos-makeup-kit-warning",
+    "meta_description": "2019's talc asbestos scare, from Claire's palettes to J&J baby powder, and what working makeup artists should change in their kits.",
+    "date": "February 05, 2019",
+    "date_iso": "2019-02-05",
+    "author": "Selma Khoury",
+    "image": "https://images.pexels.com/photos/7233312/pexels-photo-7233312.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "reuters.com",
+      "monographs.iarc.who.int",
+      "jnj.com",
+      "fda.gov"
+    ],
+    "posted_iso": "2026-12-24",
+    "historical": true,
+    "available_languages": [
+      "en"
+    ]
   }
 ]
