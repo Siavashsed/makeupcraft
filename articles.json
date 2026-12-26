@@ -943,5 +943,22 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "A $7 Sponge Can Outperform Your $60 Foundation Upgrade",
+    "slug": "makeup-application-tools-that-matter-most",
+    "meta_description": "The makeup application tools that matter most, from a working MUA: a damp sponge, small eye brushes, a good curler and clean bristles.",
+    "date": "December 26, 2026",
+    "date_iso": "2026-12-26",
+    "author": "Sofia Marino",
+    "image": "https://images.pexels.com/photos/32388556/pexels-photo-32388556.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "doi.org",
+      "aad.org"
+    ],
+    "posted_iso": "2026-12-26",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
