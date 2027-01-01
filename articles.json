@@ -1070,5 +1070,24 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Your Foundation Brush Is Overdue for a Wash Since Tuesday",
+    "slug": "how-often-wash-makeup-brushes",
+    "meta_description": "How often to wash makeup brushes: after every use for wet formulas, weekly for powders. A working MUA's method for cleaning and drying them right.",
+    "date": "January 01, 2027",
+    "date_iso": "2027-01-01",
+    "author": "Bibiana Russo",
+    "image": "https://images.pexels.com/photos/7290104/pexels-photo-7290104.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "aad.org",
+      "doi.org",
+      "cdc.gov",
+      "fda.gov"
+    ],
+    "posted_iso": "2027-01-01",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
